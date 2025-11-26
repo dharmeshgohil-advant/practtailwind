@@ -1,0 +1,7 @@
+@import 'tailwindcss';
+
+@layer components {
+  .img-gallery {
+    @apply w-80 hover:scale-110 transition duration-700 rounded border-8 border-black;
+  }
+}
